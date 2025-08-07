@@ -1,0 +1,22 @@
+# Configuração para GitHub Pages
+# Este arquivo garante que o GitHub Pages funcione corretamente
+
+# Configurações Jekyll (caso seja usado)
+markdown: kramdown
+highlighter: rouge
+
+# Plugins permitidos no GitHub Pages
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+
+# Configurações de navegação
+relative_links:
+  enabled: true
+  collections: true
+
+# Exclui arquivos desnecessários
+exclude:
+  - README.md
+  - LICENSE
+  - .gitignore

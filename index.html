@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=1.0, maximum-scale=2.0">
+    <title>Gerador de Senhas Seguras</title>
+    <meta name="description" content="Gerador de senhas seguras e personalizáveis. Crie senhas fortes com letras maiúsculas, minúsculas, números e símbolos.">
+    <meta name="keywords" content="gerador de senhas, senha segura, password generator, segurança">
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔐</text></svg>">
+    <!-- Preload da fonte para performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+    <main class="main" role="main">
+        <section class="box" aria-labelledby="main-title">
+            <h1 class="title" id="main-title">🔐 Gerador de Senhas</h1>
+            
+            <div id="pass-box" 
+                 role="textbox" 
+                 aria-label="Senha gerada, clique para copiar"
+                 aria-live="polite"
+                 tabindex="0">
+                Clique em "Gerar" para criar uma senha
+            </div>
+            
+            <div class="controls-section" role="group" aria-label="Configurações da senha">
+                <div class="row">
+                    <label for="total-char" class="left">
+                        Comprimento da Senha
+                    </label>
+                    <div class="right">
+                        <input type="number" 
+                               id="total-char" 
+                               max="50" 
+                               min="4" 
+                               value="12"
+                               aria-label="Comprimento da senha entre 4 e 50 caracteres" />
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <label for="upper-case">
+                        <div class="left">
+                           Incluir Letras Maiúsculas
+                        </div>
+                    </label>
+                    <div class="right">
+                        <input type="checkbox" 
+                               id="upper-case" 
+                               checked
+                               aria-describedby="upper-desc" />
+                        <span id="upper-desc" class="sr-only">Incluir letras maiúsculas A-Z na senha</span>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <label for="lower-case">
+                        <div class="left">
+                          Incluir Letras Minúsculas
+                        </div>
+                    </label>
+                    <div class="right">
+                        <input type="checkbox" 
+                               id="lower-case" 
+                               checked
+                               aria-describedby="lower-desc" />
+                        <span id="lower-desc" class="sr-only">Incluir letras minúsculas a-z na senha</span>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <label for="numbers">
+                        <div class="left">
+                        Incluir Números
+                        </div>
+                    </label>
+                    <div class="right">
+                        <input type="checkbox" 
+                               id="numbers" 
+                               checked
+                               aria-describedby="numbers-desc" />
+                        <span id="numbers-desc" class="sr-only">Incluir números 0-9 na senha</span>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <label for="symbols">
+                        <div class="left">
+                        Incluir Símbolos
+                        </div>
+                    </label>
+                    <div class="right">
+                        <input type="checkbox" 
+                               id="symbols"
+                               aria-describedby="symbols-desc" />
+                        <span id="symbols-desc" class="sr-only">Incluir símbolos especiais na senha</span>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <button id="btn" 
+                            type="button"
+                            aria-describedby="btn-desc">
+                        Gerar Senha Segura
+                    </button>
+                    <span id="btn-desc" class="sr-only">Gerar uma nova senha com as configurações selecionadas</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+{
+  "name": "random-password-generator",
+  "version": "1.0.0",
+  "description": "Um gerador de senhas moderno, seguro e totalmente responsivo",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server .",
+    "deploy": "gh-pages -d .",
+    "lint:css": "npx stylelint css/*.css",
+    "lint:js": "npx eslint js/*.js",
+    "validate:html": "npx html-validate index.html",
+    "test": "echo \"Projeto vanilla - testes manuais recomendados\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seu-usuario/random-password-generator.git"
+  },
+  "keywords": [
+    "password",
+    "generator",
+    "security",
+    "javascript",
+    "vanilla",
+    "responsive",
+    "accessibility",
+    "html5",
+    "css3",
+    "glassmorphism"
+  ],
+  "author": {
+    "name": "Gustavo Araújo",
+    "email": "seu-email@exemplo.com",
+    "url": "https://github.com/seu-usuario"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/seu-usuario/random-password-generator/issues"
+  },
+  "homepage": "https://seu-usuario.github.io/random-password-generator",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "stylelint": "^15.0.0",
+    "html-validate": "^7.0.0",
+    "live-server": "^1.2.2",
+    "serve": "^14.0.0",
+    "gh-pages": "^4.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
