@@ -14,15 +14,8 @@ Um gerador de senhas moderno, seguro e totalmente responsivo desenvolvido com HT
 
 ## 🚀 Demo
 
-[Ver Demo Online]([https://seu-usuario.github.io/random-password-generator](https://gustavodlk.github.io/Random-Password/))
+[Ver Demo Online](https://gustavodlk.github.io/Random-Password/)
 
-## 📱 Screenshots
-
-### Desktop
-![Desktop View](./screenshots/desktop.png)
-
-### Mobile
-![Mobile View](./screenshots/mobile.png)
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -167,4 +160,5 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 ---
 
 ⭐ Se este projeto te ajudou, considere dar uma estrela no repositório!
+
 
